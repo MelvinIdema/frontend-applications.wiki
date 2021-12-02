@@ -15,7 +15,7 @@ Uiteindelijk is er dashboard uitgekomen voor biersommeliers die probeert op een 
 7. [📃 Logboek](#📃-Logboek)
 
 # 🍺 Een speciaal biertje
-In vorige projecten heb ik de gebruiker verrast met een willekeurig speciaal biertje. Dit keer heb ik geprobeerd om de applicatie ook een echt doel te vervullen: namelijk die als side-kick van de wanna-be biersommelier. Nog steeds met dezelfde PunkAPI waarover je meer kunt lezen op de toegewijde pagina hiervoor. 
+In vorige projecten heb ik de gebruiker verrast met een willekeurig speciaal biertje. Dit keer heb ik geprobeerd om de applicatie ook een echt doel te vervullen: namelijk die als side-kick van de wanna-be biersommelier. Nog steeds met dezelfde PunkAPI waarover je meer kunt lezen op de [toegewijde pagina](📞--Punk-API) hiervoor. 
 
 # 🛠 React
 Nieuw dit project is het gebruik van de library React. Waarmee je op een hele gestructureerde manier met componenten kunt werken. Meer hierover vind je op de React pagina.
