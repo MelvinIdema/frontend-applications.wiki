@@ -7,8 +7,27 @@ Uiteindelijk is er dashboard uitgekomen voor biersommeliers die probeert op een 
 
 # 📄 Inhoudsopgave
 1. [😵‍💫 Wat is dit eigenlijk voor project?](#😵‍💫-wat-is-dit-eigenlijk-voor-project)
-2. [🍺 Een geselecteerd biertje](#🍺-een-geselecteerd-biertje)
-3. [🛠 Transformeren van de data](#🍺-een-willekeurig-biertje)
-4. [✅ Peer Reviews](#✅-Peer-Reviews)
-5. [📃 Logboek](#📃-Logboek)
+2. [🍺 Een speciaal biertje](#🍺-een-speciaal-biertje)
+3. [🛠 React](#🛠-react)
+4. [📘 Storybook](#📘-storybook)
+5. [💅🏻 Styled Components](#💅🏻-styled-components)
+6. [✅ Peer Reviews](#✅-Peer-Reviews)
+7. [📃 Logboek](#📃-Logboek)
 
+# 🍺 Een speciaal biertje
+In vorige projecten heb ik de gebruiker verrast met een willekeurig speciaal biertje. Dit keer heb ik geprobeerd om de applicatie ook een echt doel te vervullen: namelijk die als side-kick van de wanna-be biersommelier. Nog steeds met dezelfde PunkAPI waarover je meer kunt lezen op de toegewijde pagina hiervoor. 
+
+# 🛠 React
+Nieuw dit project is het gebruik van de library React. Waarmee je op een hele gestructureerde manier met componenten kunt werken. Meer hierover vind je op de React pagina.
+
+# 📘 Storybook
+Een hele fijne compagnon van React - die trouwens met elk framework, library en zelfs vanilla werkt - is Storybook. Die je echt de focus laat leggen op het bouwen van functional (web)components. Meer hierover op de Storybook pagina.
+
+# 💅🏻 Styled Components
+Naast Storybook heb ik ook gebruik gemaakt van Styled Components. Helaas wel alleen voor React bedoeld. Meer hierover... je raadt het al: op de Styled Components pagina!
+
+# ✅ Peer Reviews
+De Peer Reviews kun je bezichtigen op de Issues pagina van Github!
+
+# 📃 Logboek
+In het logboek heb ik geprobeerd gedetailleerd mijn proces bij te houden. Helaas heb ik hier, net als de vorige keer, niet genoeg nadruk op weten te leggen waardoor ik veel dagen ben vergeten in te vullen. Toch voeg ik het logboek toe. Want de eerste 2 dagen zijn veelzeggend over de rest van het proces. Waarover je meer leest op de logboek pagina.
